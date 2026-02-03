@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "./src",                          // Where your TS files are
+    "outDir": "./dist",                         // Where compiled JS files will go
+
+    /* Environment Settings */
+    "module": "NodeNext",                       // Modern Node.js module system
+    "moduleResolution": "NodeNext",
+    "target": "ES2022",                         // Supports top-level await and modern features
+    "sourceMap": true,                          // Helps in debugging
+    "declaration": true,                        // Generates .d.ts files for types
+
+    /* Stricter Typechecking */
+    "strict": true,                             // Enables all strict type-checking options
+    "noUncheckedIndexedAccess": true,           // Ensures you check if an array element exists
+    "noImplicitAny": true,                      // Prevents variables from accidentally being 'any'
+
+    /* Style & Cleanup */
+    "skipLibCheck": true,                       // Speeds up compilation by skipping library types
+    "esModuleInterop": true,                    // Allows importing CommonJS libs as ES Modules
+    "forceConsistentCasingInFileNames": true,
+    "removeComments": true,                     // Keeps the production code clean
+    "noUnusedLocals": true,                     // Errors if you define a variable but don't use it
+    "noUnusedParameters": true                  // Errors if a function has unused arguments
+  },
+  "include": ["src/**/*"],                      // Only compile files inside src
+  "exclude": ["node_modules", "**/*.test.ts"]   // Ignore these folders
+}
